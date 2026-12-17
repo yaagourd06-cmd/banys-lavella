@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaagourd06-cmd.github.io/banys-lavella/sitemap.xml
